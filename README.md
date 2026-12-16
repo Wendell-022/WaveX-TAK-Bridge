@@ -3,7 +3,7 @@
 An Android app that links a **Baofeng UV-32 running [WaveX](https://github.com/uv32-wavex/wavex-uv32) firmware** to **ATAK** over Bluetooth, and gives you full control of the radio from your phone.
 
 - **RF ⇄ ATAK:** texts and GPS positions heard on the radio show up in ATAK as map markers and All Chat Rooms messages. Your position and messages go out over RF.
-- **Radio control, like the WaveX Link page:** keypad remote, S-meter with peak and a last-minute signal graph, tuning and favourites, the radio's channel list, chat, a command console, and firmware updates over Bluetooth.
+- **Radio control, like the WaveX Link page:** keypad remote, S-meter with peak and a last-minute signal graph, tuning and favorites, the radio's channel list, chat, a command console, and firmware updates over Bluetooth.
 - **No ATAK plugin needed:** the app feeds ATAK standard Cursor-on-Target over UDP, so it works with any ATAK version (tested with ATAK-CIV 5.8).
 
 > **Unofficial.** This is an independent companion app. It is not made by or affiliated with the WaveX project, Baofeng, or the TAK Product Center. WaveX is free, open-source firmware by its own authors: get it, and its web flasher, from their repository.
@@ -15,9 +15,9 @@ An Android app that links a **Baofeng UV-32 running [WaveX](https://github.com/u
 <p align="center">
   <img src="docs/screenshots/menu-status.jpg" width="30%" alt="Menu and status page">
   <img src="docs/screenshots/remote.jpg" width="30%" alt="Remote page with the S-meter">
-  <img src="docs/screenshots/tune.jpg" width="30%" alt="Tune page with favourites">
+  <img src="docs/screenshots/tune.jpg" width="30%" alt="Tune page with favorites">
 </p>
-<p align="center"><sub>Menu and status · Remote with the S-meter · Tune and favourites</sub></p>
+<p align="center"><sub>Menu and status · Remote with the S-meter · Tune and favorites</sub></p>
 
 ## Build
 
@@ -82,7 +82,7 @@ With **Also share RF users with the whole mesh** ticked, markers also go to the 
 
 Protocol notes: [docs/PROTOCOL.md](docs/PROTOCOL.md).
 
-## Licence
+## License
 
 GPL-3.0 (see [LICENSE](LICENSE)). The Bluetooth protocol, the S-meter scale and the firmware-update framing follow the WaveX project's own Link page and documentation, which are GPL-3.0 as well.
 

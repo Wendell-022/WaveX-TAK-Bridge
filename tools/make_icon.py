@@ -52,7 +52,7 @@ def vectors(out):
             p.append(f'    <path android:fillColor="{n}" android:pathData="{circle(bx, by, br + 2.5)}"/>')
             p.append(f'    <path android:fillColor="{b}" android:pathData="{circle(bx, by, br)}"/>')
             p.append(f'    <path android:strokeColor="{WHITE}" android:strokeWidth="2.2" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="{rune}"/>')
-        else:   # themed icons: one colour, so the badge is a ring with the rune
+        else:   # themed icons: one color, so the badge is a ring with the rune
             p.append(f'    <path android:strokeColor="{WHITE}" android:strokeWidth="2.2" android:pathData="{circle(bx, by, br - 1.1)}"/>')
             p.append(f'    <path android:strokeColor="{WHITE}" android:strokeWidth="2.2" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="{rune}"/>')
         return hdr + "\n".join(p) + "\n</vector>\n"

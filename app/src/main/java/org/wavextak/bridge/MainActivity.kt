@@ -31,7 +31,7 @@ import android.widget.Toast
 
 /**
  * One screen in the OpenMANET (Outlawlabs) style: navy top bar with a text action, a boxed MENU button,
- * condensed spaced headings, monospace status chips, and dark bordered cards with coloured status dots.
+ * condensed spaced headings, monospace status chips, and dark bordered cards with colored status dots.
  */
 class MainActivity : Activity() {
     // ---------------------------------------------------------------- the OpenMANET look
@@ -442,7 +442,7 @@ class MainActivity : Activity() {
 
         val f = card()
         val fh = LinearLayout(this@MainActivity).apply { orientation = LinearLayout.HORIZONTAL; gravity = Gravity.CENTER_VERTICAL }
-        fh.addView(heading("Favourites"), LinearLayout.LayoutParams(0, WRAP_CONTENT, 1f))
+        fh.addView(heading("Favorites"), LinearLayout.LayoutParams(0, WRAP_CONTENT, 1f))
         starBtn = boxButton("★ Save current") { starCurrent() }
         fh.addView(starBtn)
         f.addView(fh)
@@ -469,7 +469,7 @@ class MainActivity : Activity() {
                 width = 0; setMargins(px(4), px(4), px(4), px(4))
             })
         }
-        if (prefs.favs.isEmpty()) favGrid.addView(text("No favourites. Tune somewhere and tap ★ SAVE CURRENT.", 13f, C.DIM, medium))
+        if (prefs.favs.isEmpty()) favGrid.addView(text("No favorites. Tune somewhere and tap ★ SAVE CURRENT.", 13f, C.DIM, medium))
     }
 
     /** Like the Link page's star: saves the frequency the radio is on, or removes it if it's already saved. */
@@ -477,7 +477,7 @@ class MainActivity : Activity() {
         val st = Bridge.st
         if (st == null || st.hz == 0L || st.mode == "F") { toast("Link the radio and tune somewhere first"); return }
         val list = prefs.favs
-        if (list.any { it.hz == st.hz }) { prefs.favs = list.filterNot { it.hz == st.hz }; toast("Removed from favourites") }
+        if (list.any { it.hz == st.hz }) { prefs.favs = list.filterNot { it.hz == st.hz }; toast("Removed from favorites") }
         else {
             val label = if (st.name.isNotEmpty() && st.name != "VFO") st.name else String.format(java.util.Locale.US, "%.4f", st.hz / 1e6)
             prefs.favs = list + Prefs.Fav(label, st.hz); toast("Saved $label")
