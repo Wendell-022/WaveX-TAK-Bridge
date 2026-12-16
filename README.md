@@ -10,6 +10,15 @@ An Android app that links a **Baofeng UV-32 running [WaveX](https://github.com/u
 
 **Download:** [latest APK](../../releases/latest/download/WaveX-TAK-Bridge.apk) (Android 8 or later, sideloaded).
 
+## Screenshots
+
+<p align="center">
+  <img src="docs/screenshots/menu-status.jpg" width="30%" alt="Menu and status page">
+  <img src="docs/screenshots/remote.jpg" width="30%" alt="Remote page with the S-meter">
+  <img src="docs/screenshots/tune.jpg" width="30%" alt="Tune page with favourites">
+</p>
+<p align="center"><sub>Menu and status · Remote with the S-meter · Tune and favourites</sub></p>
+
 ## Build
 
 **Option A: GitHub, no tools on your PC.** Push this folder to a GitHub repository; private is fine. The included workflow (`.github/workflows/build.yml`) builds a debug APK on every push. Open the repo's **Actions** tab, open the latest run, and download **wavex-tak-bridge-debug** from Artifacts.

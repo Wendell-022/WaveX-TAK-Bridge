@@ -46,8 +46,10 @@ class SMeterView(ctx: Context) : View(ctx) {
     private val oval = RectF()
 
     fun setLevel(v: Int) {
-        if (v.toFloat() == target) return
-        target = v.toFloat()
+        val f = v.toFloat()
+        if (f >= peak) { peak = f; peakAt = SystemClock.uptimeMillis() }   // the peak text is right at once, not a frame later
+        if (f == target) return
+        target = f
         invalidate()
     }
 
